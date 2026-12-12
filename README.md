@@ -69,20 +69,20 @@
 
 <!-- ![Top contributed repositories](https://github-contributor-stats.vercel.app/api?username=say-het&limit=5&theme=dark&combine_all_yearly_contributions=true) -->
 
-## GSSoC (2024) Badges 🪶
+
+## 🪶 GSSoC (2024) Badges
 
 <p align="center">
   <a href="https://gssoc.girlscript.tech/leaderboard">
-    <img src="https://raw.githubusercontent.com/GSSoC24/Postman-Challenge/main/docs/assets/Postman%20White.png" alt="GSSoC Postman White badge" width="100" height="100" />
-    <img src="https://raw.githubusercontent.com/GSSoC24/Postman-Challenge/main/docs/assets/1.png" alt="GSSoC 1 badge" width="100" height="100" />
-    <img src="https://raw.githubusercontent.com/GSSoC24/Postman-Challenge/main/docs/assets/2.png" alt="GSSoC 2 badge" width="100" height="100" />
-    <img src="https://raw.githubusercontent.com/GSSoC24/Postman-Challenge/main/docs/assets/3.png" alt="GSSoC 3 badge" width="100" height="100" />
-    <img src="https://raw.githubusercontent.com/GSSoC24/Postman-Challenge/main/docs/assets/4.png" alt="GSSoC 4 badge" width="100" height="100" />
-    <img src="https://raw.githubusercontent.com/GSSoC24/Postman-Challenge/main/docs/assets/5.png" alt="GSSoC 5 badge" width="100" height="100" />
-    <img src="https://raw.githubusercontent.com/GSSoC24/Postman-Challenge/main/docs/assets/6.png" alt="GSSoC 6 badge" width="100" height="100" />
+    <img src="https://raw.githubusercontent.com/Shashankckotagi/Postman-Challenge/main/docs/assets/Postman%20White.png" width="100" />
+    <img src="https://raw.githubusercontent.com/Shashankckotagi/Postman-Challenge/main/docs/assets/1.png" width="100" />
+    <img src="https://raw.githubusercontent.com/Shashankckotagi/Postman-Challenge/main/docs/assets/2.png" width="100" />
+    <img src="https://raw.githubusercontent.com/Shashankckotagi/Postman-Challenge/main/docs/assets/3.png" width="100" />
+    <img src="https://raw.githubusercontent.com/Shashankckotagi/Postman-Challenge/main/docs/assets/4.png" width="100" />
+    <img src="https://raw.githubusercontent.com/Shashankckotagi/Postman-Challenge/main/docs/assets/5.png" width="100" />
+    <img src="https://raw.githubusercontent.com/Shashankckotagi/Postman-Challenge/main/docs/assets/6.png" width="100" />
   </a>
 </p>
-
 ### 😂 Random Dev Meme
 
 <p align="center">
