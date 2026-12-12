@@ -62,12 +62,10 @@
 
 ![Random developer quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
-### 🔝 Top Contributed Repositories
 
-<!-- The old contributor-stats widget has reported hosting failures. Use the GitHub link below, or restore the image if the service becomes available. -->
-[View my repositories and contributions on GitHub](https://github.com/say-het?tab=repositories)
+## 🔝 Top Contributed Repositories
 
-<!-- ![Top contributed repositories](https://github-contributor-stats.vercel.app/api?username=say-het&limit=5&theme=dark&combine_all_yearly_contributions=true) -->
+![Top Contributed Repositories](./github-contributor-stats.svg)
 
 
 ## 🪶 GSSoC (2024) Badges
